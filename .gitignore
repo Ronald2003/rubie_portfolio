@@ -3,9 +3,10 @@ dist/
 .DS_Store
 *.log
 
-# Optional: raw source copies (all web assets are already in public/media/)
-New folder/
-E-PORTFOLIO-DESCRIPTION.pdf
-Grade 7 TLE Home Economics Detailed Lesson Plan.pdf
-mindset-for-success-thriving-as-a-distance-learner-student_certificate_of_achievement_uv0mg98.pdf
-Profile.png
+# Raw source copies in project root (web assets live in public/media/)
+/New folder/
+/E-PORTFOLIO-DESCRIPTION.pdf
+/Grade 7 TLE Home Economics Detailed Lesson Plan.pdf
+/mindset-for-success-thriving-as-a-distance-learner-student_certificate_of_achievement_uv0mg98.pdf
+/Profile.png
+!public/media/profile.png
